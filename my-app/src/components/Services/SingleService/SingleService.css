@@ -1,0 +1,116 @@
+.single-service {
+    box-shadow: 4px 4px 8px rgba(36, 3, 3, 0.2);
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.4rem 1.4rem;
+    /* overflow: hidden; */
+    transition: transform 300ms ease-in-out;
+}
+
+.single-service:hover {
+    transform: scale(1.15) ;
+}
+
+.service-content {
+    /* Use normal document flow so icon and title stack vertically */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.service-icon {
+    position: relative;
+    margin-bottom: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-icon > svg {
+    font-size: 2.8rem;
+    /* color: #000000; */
+}
+
+.service-icon img, .service-icon .service-img {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.single-service:hover svg{
+    animation: magic 0.7s ease-in-out both;
+}
+
+@keyframes magic {
+    0%, 100%{
+        transform: translate(0,0);
+    }
+    25%{
+        transform: translate(0,-20px);
+    }
+    50%{
+        transform: translate(0,0px);
+    }
+    75%{
+        transform: translate(0,-10px);
+    }
+}
+
+.service-content > h4 {
+    margin: 0;
+    padding: 0 0.25rem;
+    font-family: var(--primaryFont);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.2;
+    color: #000000;
+}
+
+@media screen and (max-width: 800px) {
+    .single-service {
+        width: 160px;
+        height: 160px;
+        padding: 1.2rem 1.2rem;
+    }
+    .service-icon > svg {
+        font-size: 2.5rem;
+    }
+    .service-icon img, .service-icon .service-img {
+        width: 84px;
+        height: 84px;
+    }
+    
+    .service-content > h4 {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .single-service {
+        width: 150px;
+        height: 150px;
+        padding: 1.2rem 1.2rem;
+    }
+    .service-icon > svg {
+        font-size: 2.2rem;
+    }
+    .service-icon img, .service-icon .service-img {
+        width: 72px;
+        height: 72px;
+    }
+    .service-content > h4 {
+        font-size: 13px;
+        
+    }
+}
